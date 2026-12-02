@@ -64,7 +64,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,react,nextjs,swift,nodejs,express,supabase,postgres,python,r,tailwind,git,figma,vscode,xcode&perline=8&theme=dark" alt="Tech stack icons">
+    <img src="https://skillicons.dev/icons?i=ts,js,python,java,c,cpp,r,swift,react,nextjs,nodejs,express,tailwind,supabase,postgres,pytorch,git,github,githubactions,docker,linux,figma,vscode,xcode&perline=8&theme=dark" alt="Tech stack icons">
   </a>
 </p>
 
