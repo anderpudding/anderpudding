@@ -60,7 +60,6 @@ function svg(t) {
   const dots = pts.map((p, i) => days[i].contributionCount ? `<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="3.5" fill="${t.dot}" stroke="${t.accent}" stroke-width="2"/>` : "").join("");
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
 <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${t.accent}" stop-opacity=".45"/><stop offset="1" stop-color="${t.accent}" stop-opacity="0"/></linearGradient></defs>
-<rect width="${W}" height="${H}" rx="14" fill="${t.bg}"/>
 <text x="${L}" y="38" fill="${t.title}" font-size="18" font-weight="700">Contribution Activity</text>
 <text x="${W - R}" y="38" text-anchor="end" fill="${t.accent}" font-size="13">${total} contributions · last ${DAYS} days</text>
 ${grid}${labels}

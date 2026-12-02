@@ -79,9 +79,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anderpudding/anderpudding/output/activity-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anderpudding/anderpudding/output/activity-light.svg">
-    <img alt="Contribution activity graph" src="https://raw.githubusercontent.com/anderpudding/anderpudding/output/activity-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anderpudding/anderpudding/output/activity-dark.svg?v=3">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anderpudding/anderpudding/output/activity-light.svg?v=3">
+    <img alt="Contribution activity graph" src="https://raw.githubusercontent.com/anderpudding/anderpudding/output/activity-dark.svg?v=3" width="100%">
   </picture>
 </p>
 
