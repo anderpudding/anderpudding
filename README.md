@@ -9,13 +9,12 @@
 -->
 
 <!-- ═══════════════ BANNER (light / dark) ═══════════════ -->
-<div align="center">
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:24283B,100:9ECE6A&height=220&section=header&text=&fontSize=0&animation=fadeIn">
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:C6E8A0,100:9ECE6A&height=220&section=header&text=&fontSize=0&animation=fadeIn">
-    <img alt="Banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:24283B,100:9ECE6A&height=220&section=header&text=&fontSize=0&animation=fadeIn" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="art/header-dark.svg">
+    <img alt="Sungjun Lee" src="art/header-light.svg" width="100%">
   </picture>
-</div>
+</p>
 
 <!-- ═══════════════ TITLE ═══════════════ -->
 <h1 align="center">Hey there, I'm Sungjun <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="32" alt="wave"></h1>
